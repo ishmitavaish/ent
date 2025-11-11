@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Name - Home</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #222;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #ffffff;
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .logo {
+      color: #001f3f; /* Navy Blue */
+      font-size: 28px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 30px;
+    }
+    nav a {
+      color: #222;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    nav a:hover {
+      color: #001f3f;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 100px 80px;
+      background-color: #e9edf6; /* Light navy-tinted background */
+    }
+    .hero-text {
+      max-width: 600px;
+    }
+    .hero-text h1 {
+      font-size: 56px;
+      font-weight: 700;
+      color: #001f3f; /* Navy Blue */
+      margin-bottom: 20px;
+    }
+    .hero-text p {
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+    .btn {
+      background-color: #001f3f; /* Navy Blue */
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 25px;
+      border: none;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover {background-color: #001736;}
+    .section {
+      padding: 80px 60px;
+      text-align: center;
+    }
+    .section h2 {
+      font-size: 36px;
+      color: #001f3f; /* Navy Blue */
+      margin-bottom: 20px;
+    }
+    .section p {
+      font-size: 18px;
+      color: #555;
+      max-width: 800px;
+      margin: 0 auto 40px;
+    }
+    footer {
+      background-color: #001f3f; /* Navy Blue */
+      color: #fff;
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">Company Name</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#hire">Hire Freelancers</a>
+      <a href="#find-work">Find Work</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Find the perfect talent for your business</h1>
+      <p>Connect with skilled professionals and trusted clients on Company Name. Hire or get hired with confidence on a secure and easy-to-use platform.</p>
+      <a href="#hire" class="btn">Get Started</a>
+    </div>
+    <img src="https://via.placeholder.com/500x350" alt="Freelancers illustration" style="border-radius:10px;">
+  </section>
+
+  <section class="section" id="why-us">
+    <h2>Why Choose Company Name?</h2>
+    <p>We combine the best of technology, community, and opportunity to empower freelancers and businesses worldwide. Our platform ensures verified profiles, secure payments, and top-notch service quality.</p>
+    <a href="#hire" class="btn">Learn More</a>
+  </section>
+
+  <section class="section" id="hire">
+    <h2>Hire Top Freelancers</h2>
+    <p>Discover experts across design, marketing, development, writing, and more. Post a job and start collaborating within hours.</p>
+    <a href="#find-work" class="btn">Post a Job</a>
+  </section>
+
+  <section class="section" id="find-work">
+    <h2>Find Work That Fits You</h2>
+    <p>Join thousands of freelancers building their dream careers. Find remote projects, apply easily, and grow your portfolio.</p>
+    <a href="#home" class="btn">Join Now</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Company Name</p>
+  </footer>
+</body>
+</html>
